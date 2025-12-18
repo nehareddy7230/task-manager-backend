@@ -2,8 +2,9 @@ const taskForm = document.getElementById('taskForm');
 const taskList = document.getElementById('taskList');
 const scoreBox = document.getElementById('score'); // add this in HTML
 
-const API_URL = 'http://localhost:5000/tasks';
-const SCORE_URL = 'http://localhost:5000/score';
+const API_URL = '/tasks';
+const SCORE_URL = '/score';
+
 
 // ---------------- Fetch tasks ----------------
 const fetchTasks = async () => {
